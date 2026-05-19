@@ -1,0 +1,43 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# Packages
+packages/
+node_modules/
+
+# User files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Database
+*.mdf
+*.ldf
+*.bak
+
+# Publish folders
+Publish/
+publish/
+
+# Logs
+*.log
+
+# Temp
+Temp/
+tmp/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Config
+Web.config
+Web.Release.config
+appsettings.json
+
+# SQL sensitive files
+SQLQuery1.sql
+Database.sql
